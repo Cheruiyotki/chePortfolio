@@ -1,16 +1,41 @@
-# React + Vite
+# ChePortfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio site built with Vite + React.
 
-Currently, two official plugins are available:
+## About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This repository contains my personal portfolio website. It uses Vite and React for a fast development experience. Components are scaffolded but intentionally left empty so I can implement them myself.
 
-## React Compiler
+## What I added
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Scaffolding for the following components (empty by design so I can implement them):
+	- `src/components/Navbar.jsx`
+	- `src/components/ProjectCards.jsx`
+	- `src/components/Footer.jsx`
+	- `src/components/ContactMe.jsx`
 
-## Expanding the ESLint configuration
+## Project structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- `index.html`, `src/main.jsx`, and `src/App.jsx` are the app entry points.
+- Empty component stubs live in `src/components/`.
+
+## Scripts
+
+Install dependencies (using npm or pnpm):
+
+```
+pnpm install
+pnpm dev
+```
+
+or with npm:
+
+```
+npm install
+npm run dev
+```
+
+## Next steps
+
+- Implement the UI for the scaffolded components listed above.
+- Update `src/App.jsx` to import and use your components as you implement them.
