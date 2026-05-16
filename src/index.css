@@ -3,7 +3,7 @@
 
 /* Textured dark green background used to validate Tailwind/CSS */
 .bg-textured-dark-green {
-	background-color: #0b3d2e;
-	background-image: radial-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(45deg, rgba(255,255,255,0.01) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.01) 75%, rgba(255,255,255,0.01));
+	background-color: #011811;
+	background-image: radial-gradient(rgba(250,255,255,0.02) 1px, transparent 1px), linear-gradient(45deg, rgba(255,255,255,0.01) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.01) 75%, rgba(255,255,255,0.01));
 	background-size: 10px 10px, 20px 20px;
 }
